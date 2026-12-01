@@ -3,11 +3,12 @@
 :root {
   --ember-bg: #141210;
   --ember-surface: #1d1a17;
-  --ember-gold: #c5a467;
+  --ember-gold: #c5ab6b;
   --ember-cream: #f8f5ef;
-  --ember-muted: #9e968b;
-  --font-serif: "Playfair Display", Georgia, serif;
-  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --ember-muted: #878787;
+  --font-script: "Great Vibes", cursive;
+  --font-heading: "Poppins", sans-serif;
+  --font-sans: "Open Sans", sans-serif;
 }
 
 html {
@@ -21,6 +22,14 @@ body {
   overflow-x: hidden;
 }
 
+h1,
+h2,
+h3,
+h4,
 .font-culinary {
-  font-family: var(--font-serif);
+  font-family: var(--font-heading);
+}
+
+.font-script {
+  font-family: var(--font-script);
 }

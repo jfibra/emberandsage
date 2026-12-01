@@ -52,10 +52,10 @@ export default function HomePage() {
       <section className="bg-[#F8F5EF] py-20 text-[#141210] lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C5A467]">
-              From Our Kitchen
+            <span className="font-script block text-4xl text-[#C5AB6B]">
+              Discover
             </span>
-            <h2 className="mt-2 font-culinary text-4xl font-semibold text-[#141210] sm:text-5xl">
+            <h2 className="mt-1 font-culinary text-3xl font-bold uppercase tracking-wider text-[#141210] sm:text-4xl">
               Signature Hearth Creations
             </h2>
           </div>
